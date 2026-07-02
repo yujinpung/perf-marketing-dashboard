@@ -1,0 +1,29 @@
+# 대외비 실데이터 — 절대 커밋 금지
+data/channel/
+data/appsflyer/
+data/processed/
+
+# 시크릿
+secrets/
+.env
+*.token
+token*.json
+*oauth*client*.json
+
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 산출물/임시
+*.png
+!dashboard/preview.png
+.DS_Store
+Thumbs.db
+
+# 이 데모와 무관한 내부/스크래핑 파일 (공개 제외)
+CLAUDE.md
+naver_*.csv
+naver_*.json
+
